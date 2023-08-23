@@ -1,7 +1,4 @@
 Welcome to the SIEM-Logging wiki!
-test
-
-test02
 
 # Still in-progress
 - [x] SIEM-Logging
